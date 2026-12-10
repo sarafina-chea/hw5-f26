@@ -8,6 +8,12 @@ window.addEventListener("load", function() {
 	console.log("Auto play is set to " + video.autoplay);
 	console.log("Loop is set to " + video.loop);
 
+		document.querySelector("#play").addEventListener("click", function() {
+		console.log("Play Video");
+		video.play();
+		document.querySelector("#volume").innerHTML = video.volume * 100 + "%";
+	});
+
 });
 
 // document.querySelector("#play").addEventListener("click", function() {
